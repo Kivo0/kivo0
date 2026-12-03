@@ -2,5 +2,5 @@
 ``` diff \
 -!A NeW inspirational quote every day!- 
 ```
-Dripping water hollows out stone, not through force but through persistence. \
-by Ovid
+You get depressed because you know that you're not what you should be. \
+by Marilyn Manson
