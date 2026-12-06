@@ -2,5 +2,5 @@
 ``` diff \
 -!A NeW inspirational quote every day!- 
 ```
-Management is doing things right; leadership is doing the right things. \
-by Peter F. Drucker
+People are not lazy, they simply have impotent goals.. that is.. goals that do not inspire them. \
+by Anthony Robbins
