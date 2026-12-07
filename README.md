@@ -2,5 +2,5 @@
 ``` diff \
 -!A NeW inspirational quote every day!- 
 ```
-People are not lazy, they simply have impotent goals.. that is.. goals that do not inspire them. \
-by Anthony Robbins
+There are a lot of things I wish I would have done, instead of just sitting around and complaining about having a boring life. \
+by Kurt Cobain
