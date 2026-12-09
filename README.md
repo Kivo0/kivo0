@@ -2,5 +2,5 @@
 ``` diff \
 -!A NeW inspirational quote every day!- 
 ```
-I would rather be a superb meteor, every atom of me in magnificent glow, than a sleepy and permanent planet. \
-by Jack London
+The place in which I'll fit will not exist until I make it. \
+by James Baldwin
