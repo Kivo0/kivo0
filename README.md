@@ -2,5 +2,5 @@
 ``` diff \
 -!A NeW inspirational quote every day!- 
 ```
-The place in which I'll fit will not exist until I make it. \
-by James Baldwin
+Kill your darlings, kill your darlings, even when it breaks your egocentric little scribbler’s heart, kill your darlings. \
+by Stephen King
