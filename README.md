@@ -2,5 +2,5 @@
 ``` diff \
 -!A NeW inspirational quote every day!- 
 ```
-Liberty, equality — bad principles! The only true principle for humanity is justice; and justice to the feeble becomes necessarily protection or kindness. \
-by Henri-Frédéric Amiel
+I try to stay in a constant state of confusion just because of the expression it leaves on my face. \
+by Johnny Depp
