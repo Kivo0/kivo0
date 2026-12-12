@@ -2,5 +2,5 @@
 ``` diff \
 -!A NeW inspirational quote every day!- 
 ```
-Kill your darlings, kill your darlings, even when it breaks your egocentric little scribbler’s heart, kill your darlings. \
-by Stephen King
+Liberty, equality — bad principles! The only true principle for humanity is justice; and justice to the feeble becomes necessarily protection or kindness. \
+by Henri-Frédéric Amiel
