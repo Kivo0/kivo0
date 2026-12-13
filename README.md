@@ -2,5 +2,5 @@
 ``` diff \
 -!A NeW inspirational quote every day!- 
 ```
-I try to stay in a constant state of confusion just because of the expression it leaves on my face. \
-by Johnny Depp
+To banish imperfection is to destroy expression, to check exertion, to paralyze vitality. \
+by John Ruskin
