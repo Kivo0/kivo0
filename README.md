@@ -2,5 +2,5 @@
 ``` diff \
 -!A NeW inspirational quote every day!- 
 ```
-To banish imperfection is to destroy expression, to check exertion, to paralyze vitality. \
-by John Ruskin
+Maybe the target nowadays is not to discover what we are but to refuse what we are. \
+by Michel Foucault
