@@ -2,5 +2,5 @@
 ``` diff \
 -!A NeW inspirational quote every day!- 
 ```
-Maybe the target nowadays is not to discover what we are but to refuse what we are. \
-by Michel Foucault
+The indispensable first step to getting the things you want out of life is this: decide what you want. \
+by Ben Stein
