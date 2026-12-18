@@ -2,5 +2,5 @@
 ``` diff \
 -!A NeW inspirational quote every day!- 
 ```
-We are each of us angels with only one wing, and we can only fly by embracing one another. \
-by Luciano De Crescenzo
+If you don't turn your life into a story, you just become a part of someone else's story. \
+by Terry Pratchett
