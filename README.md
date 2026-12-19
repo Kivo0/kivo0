@@ -2,5 +2,5 @@
 ``` diff \
 -!A NeW inspirational quote every day!- 
 ```
-If you don't turn your life into a story, you just become a part of someone else's story. \
-by Terry Pratchett
+Do not swear by the moon, for she changes constantly. then your love would also change. \
+by William Shakespeare
