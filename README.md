@@ -2,5 +2,5 @@
 ``` diff \
 -!A NeW inspirational quote every day!- 
 ```
-Do not swear by the moon, for she changes constantly. then your love would also change. \
-by William Shakespeare
+Be reverent before the dawning day. Do not think of what will be in a year, or in ten years. Think of to-day. \
+by Romain Rolland
