@@ -2,5 +2,5 @@
 ``` diff \
 -!A NeW inspirational quote every day!- 
 ```
-Be reverent before the dawning day. Do not think of what will be in a year, or in ten years. Think of to-day. \
-by Romain Rolland
+We cannot define the true meaning of the word patience without becoming impatient ourselves. \
+by Mwanandeke Kindembo
