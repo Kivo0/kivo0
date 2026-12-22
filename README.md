@@ -2,5 +2,5 @@
 ``` diff \
 -!A NeW inspirational quote every day!- 
 ```
-We cannot define the true meaning of the word patience without becoming impatient ourselves. \
-by Mwanandeke Kindembo
+The world is full of obvious things which nobody by any chance ever observes. \
+by Arthur Conan Doyle
