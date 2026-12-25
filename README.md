@@ -2,5 +2,5 @@
 ``` diff \
 -!A NeW inspirational quote every day!- 
 ```
-Solitude sometimes is best society. \
-by John Milton
+The wisdom of the wise, and the experience of ages, may be preserved by quotation. \
+by Benjamin Disraeli
