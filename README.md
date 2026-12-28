@@ -2,5 +2,5 @@
 ``` diff \
 -!A NeW inspirational quote every day!- 
 ```
-We don’t need natural disasters. We’re building our own. \
-by Jiri Lev
+The less we depend on each other, the less connected we become. \
+by Teal Swan
