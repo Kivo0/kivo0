@@ -2,5 +2,5 @@
 ``` diff \
 -!A NeW inspirational quote every day!- 
 ```
-The less we depend on each other, the less connected we become. \
-by Teal Swan
+We must accept finite disappointment, but never lose infinite hope. \
+by Martin Luther King, Jr.
