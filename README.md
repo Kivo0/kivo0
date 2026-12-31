@@ -2,5 +2,5 @@
 ``` diff \
 -!A NeW inspirational quote every day!- 
 ```
-Travelling, one accepts everything; indignation stays at home. One looks, one listens, one is roused to enthusiasm by the most dreadful things because they are new. Good travellers are heartless. \
-by Elias Canetti
+The truth is not for all men but only for those who seek it. \
+by Ayn Rand
